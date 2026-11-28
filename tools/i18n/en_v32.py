@@ -85,3 +85,8 @@ EXTRA32.update({
  '🎨 <b>Bagong <b>K&amp;A Studios</b> page</b>': '🎨 <b>New <b>K&amp;A Studios</b> page</b>',
  '🎬 Bagong loading screen at pahina ng <b>K&amp;A Studios</b>': '🎬 New loading screen and <b>K&amp;A Studios</b> page',
 })
+EXTRA32.update({
+ 'v3.3.1 — Mas Simpleng Home': 'v3.3.1 — A Simpler Home', 'Mas Simpleng Home': 'A Simpler Home',
+ "🏠 Mas simpleng home screen: LOAD, SETTING at PAANO lang · ✨ Ano'ng bago? — nasa ☰ menu na": "🏠 A simpler home screen: just LOAD, SETTINGS and HOW TO · ✨ What's new? — now in the ☰ menu",
+ '🇵🇭 K&amp;A Studios: "A Filipino Original Game"': '🇵🇭 K&amp;A Studios: "A Filipino Original Game"',
+})

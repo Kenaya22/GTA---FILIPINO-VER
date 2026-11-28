@@ -1,5 +1,9 @@
 # Changelog — Hari ng Kalsada
 
+## v3.3.1: Mas Simpleng Home / A Simpler Home (2026-11-28)
+- 🏠 Home screen buttons are now just LOAD (when you have a save), SETTINGS and HOW TO; "What's new" moved to the pause menu (☰) and still opens automatically after an update
+- 🇵🇭 The K&A Studios page now reads "A Filipino Original Game"
+
 ## v3.3: Bagong Itsura / A New Look (2026-11-26)
 - 🎨 New K&A Studios artwork: **app icon** (all sizes + Android maskable), **logo** (background removed, on the home and loading screens, gently animated), **cover art** as the animated home-screen background, a new 1024×500 store feature graphic and a 1200×630 link-preview image for Messenger/Facebook
 - 📝 App name and share description updated (6 places, 7 chapters)

@@ -17,6 +17,10 @@ const PLACES = [
   ['race', '🏁', 'Karera'], ['ferry', '⛴', 'Ferry'], ['airport', '✈️', 'Paliparan'], ['depot', '🚑', 'Ambulansya / Bumbero'], ['evac', '⛺', 'Evacuation'], ['police', '🚓', 'Presinto'],
 ];
 const CHANGES = [
+  { v: '3.3.1', title: 'Mas Simpleng Home', date: 'Nobyembre 2026', items: [
+    '🏠 Mas simpleng home screen: LOAD, SETTING at PAANO lang · ✨ Ano\'ng bago? — nasa ☰ menu na',
+    '🇵🇭 K&A Studios: "A Filipino Original Game"',
+  ] },
   { v: '3.3', title: 'Bagong Itsura', date: 'Nobyembre 2026', items: [
     '🎨 <b>Bagong itsura!</b> Bagong app icon, logo at cover art ng K&A Studios sa home, loading at store',
   ] },
@@ -257,7 +261,6 @@ const UI = {
     $('tut-ok').addEventListener('pointerdown', (e) => { e.stopPropagation(); TUT.next(); });
     $('tut-skip').addEventListener('pointerdown', (e) => { e.stopPropagation(); TUT.end(true); });
     $('btn-tut').onclick = () => { this.hide('help'); if (G.started) { this.hide('pause'); G.paused = false; TUT.start(); } else { this.hide('help'); this.openNewGame(); } };
-    $('btn-version').onclick = () => this.openWhatsNew();
     $('btn-pnew').onclick = () => this.openWhatsNew();
     $('t-ver').textContent = `v${GAME_VERSION}`;
     $('btn-wnclose').onclick = () => { this.hide('whatsnew'); try { localStorage.setItem('harinkalsada_seenver', GAME_VERSION); } catch (e) { } };
